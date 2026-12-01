@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Just talk! — Your Language Friend</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="/" class="brand">
+            <span class="brand-name">Just talk!</span>
+            <span class="tagline">Feel free</span>
+        </a>
+
+        <nav class="navigation">
+            <a href="/">Home</a>
+            <a href="#about">About</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="/login">Log in</a>
+        </nav>
+
+        <a href="#start" class="header-button">Start talking</a>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+                <p class="welcome-text">YOUR LANGUAGE FRIEND</p>
+
+                <h1>
+                    <span class="headline-line">Don't be perfect.</span>
+                    <span class="headline-accent">Just talk!</span>
+                </h1>
+
+                <p class="hero-description">
+                    A friendly place to speak, share ideas
+                    and feel comfortable being yourself.
+                </p>
+
+                <a href="#start" class="start-button">
+                    Start a conversation
+                    <span aria-hidden="true">→</span>
+                </a>
+
+                <p class="hero-note">
+                    No pressure. No judgement. Just conversation.
+                </p>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <span>Our photo will be here</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section class="values" id="about">
+
+            <h2>Here, you can just be yourself.</h2>
+
+            <div class="values-grid">
+
+                <p>You can speak without being judged.</p>
+
+                <p>You don't need to know everything.</p>
+
+                <p>You can make mistakes.</p>
+
+                <p>You can talk about things that matter to you.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS SECTION -->
+
+        <section class="learning-section" id="how-it-works">
+
+            <h2>How it works</h2>
+
+            <p class="learning-intro">
+                Talk naturally. Learn along the way.
+            </p>
+
+            <p class="learning-description">
+                Your Language Friend helps you practise your language
+                through real conversations. Discover new words,
+                express your thoughts and improve your skills
+                at your own pace.
+            </p>
+
+            <div class="learning-grid">
+
+                <div class="learning-card">
+                    <h3>Speak freely</h3>
+                    <p>
+                        Build confidence through everyday conversations.
+                    </p>
+                </div>
+
+                <div class="learning-card">
+                    <h3>Learn new words</h3>
+                    <p>
+                        Discover useful expressions in context.
+                    </p>
+                </div>
+
+                <div class="learning-card">
+                    <h3>Improve naturally</h3>
+                    <p>
+                        Develop your skills one conversation at a time.
+                    </p>
+                </div>
+
+                <div class="learning-card">
+                    <h3>Get help when you need it</h3>
+                    <p>
+                        Ask questions and receive gentle explanations.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- START SECTION -->
+
+        <section class="start-section" id="start">
+
+            <h2>Ready to talk?</h2>
+
+            <p>Your language journey starts with a conversation.</p>
+
+            <a href="/chat" class="start-button">
+                Let's talk
+                <span aria-hidden="true">→</span>
+            </a>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
