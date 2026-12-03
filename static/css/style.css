@@ -1,3 +1,4 @@
+
 /* =========================================
    JUST TALK! — MAIN DESIGN
    ========================================= */
@@ -37,9 +38,11 @@ body {
 
     background: linear-gradient(
         115deg,
-        #EAF8FF 0%,
-        #D2F0FA 45%,
-        #AEE2F2 100%
+        #edf9ff 0%,
+        #cceaff 28%,
+        #cceee9 48%,
+        #91dcb7 74%,
+        #39ad78 100%
     );
 
     min-height: 100vh;
