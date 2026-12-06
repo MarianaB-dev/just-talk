@@ -10,6 +10,16 @@ def home():
     return render_template("index.html")
 
 
+@app.route("/how-it-works")
+def how_it_works():
+    return render_template("how_it_works.html")
+
+
+@app.route("/voice")
+def voice():
+    return render_template("voice.html")
+
+
 @app.route("/api/chat", methods=["POST"])
 def chat():
     data = request.get_json()

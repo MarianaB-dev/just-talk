@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>How It Works | Just talk!</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="app-shell information-page">
+
+        <header class="header">
+
+            <a href="{{ url_for('home') }}" class="brand">
+                <span class="brand-name">Just <span>talk!</span></span>
+                <span class="tagline">YOUR LANGUAGE FRIEND</span>
+            </a>
+
+            <nav class="navigation" aria-label="Main navigation">
+                <a href="{{ url_for('home') }}" class="nav-link">Home</a>
+
+                <a href="{{ url_for('how_it_works') }}" class="nav-link active">
+                    How it works
+                </a>
+
+                <a href="{{ url_for('voice') }}" class="nav-link">
+                    Start Conversation
+                </a>
+            </nav>
+
+        </header>
+
+
+        <main class="information-main">
+
+            <div class="information-heading">
+
+                <span class="welcome-label">
+                    <span class="status-dot"></span>
+                    A SIMPLE WAY TO PRACTISE
+                </span>
+
+                <h1>
+                    How does it
+                    <span class="headline-accent">work?</span>
+                </h1>
+
+                <p>
+                    Practising a new language can feel natural and enjoyable.
+                    Just talk! gives you a friendly space to speak, listen
+                    and become more confident.
+                </p>
+
+            </div>
+
+
+            <div class="steps-container">
+
+                <article class="step-card">
+
+                    <div class="step-number">01</div>
+                    <div class="step-icon">◎</div>
+
+                    <h2>Choose your language</h2>
+
+                    <p>
+                        Select the language you want to practise.
+                        You can learn at your own pace and choose
+                        what feels comfortable for you.
+                    </p>
+
+                </article>
+
+
+                <article class="step-card">
+
+                    <div class="step-number">02</div>
+                    <div class="step-icon">♫</div>
+
+                    <h2>Start speaking</h2>
+
+                    <p>
+                        Press the microphone and start talking.
+                        Speak naturally about your day, interests
+                        or anything you would like to discuss.
+                    </p>
+
+                </article>
+
+
+                <article class="step-card">
+
+                    <div class="step-number">03</div>
+                    <div class="step-icon">✧</div>
+
+                    <h2>Listen and continue</h2>
+
+                    <p>
+                        Your AI conversation partner listens and
+                        responds with a voice. Keep the conversation
+                        going and build confidence step by step.
+                    </p>
+
+                </article>
+
+            </div>
+
+
+            <div class="information-bottom">
+
+                <div class="information-message">
+
+                    <span class="message-symbol">✦</span>
+
+                    <div>
+                        <h2>No pressure. No judgement.</h2>
+
+                        <p>
+                            You do not need perfect grammar or perfect
+                            pronunciation. Mistakes are part of learning.
+                            The most important thing is to speak freely.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="information-action">
+
+                    <a href="{{ url_for('voice') }}" class="action-button primary-button">
+                        <span>Start conversation</span>
+                        <span class="button-arrow">↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </main>
+
+
+        <footer class="footer">
+
+            <span class="footer-brand">
+                Just talk!
+                <span class="footer-dot">·</span>
+                Your Language Friend
+            </span>
+
+            <span class="footer-copyright">
+                © 2026 Just talk! All rights reserved.
+            </span>
+
+            <span class="footer-tagline">
+                Your space to speak freely.
+            </span>
+
+        </footer>
+
+    </div>
+
+</body>
+</html>

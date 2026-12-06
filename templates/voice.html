@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Start Conversation | Just talk!</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="app-shell voice-page">
+
+        <header class="header">
+
+            <a href="{{ url_for('home') }}" class="brand">
+                <span class="brand-name">Just <span>talk!</span></span>
+                <span class="tagline">YOUR LANGUAGE FRIEND</span>
+            </a>
+
+            <nav class="navigation" aria-label="Main navigation">
+                <a href="{{ url_for('home') }}" class="nav-link">Home</a>
+
+                <a href="{{ url_for('how_it_works') }}" class="nav-link">
+                    How it works
+                </a>
+
+                <a href="{{ url_for('voice') }}" class="nav-link active">
+                    Start Conversation
+                </a>
+            </nav>
+
+        </header>
+
+
+        <main class="voice-main">
+
+            <div class="voice-heading">
+
+                <div class="welcome-label">
+                    <span class="status-dot"></span>
+                    YOUR PERSONAL AI LANGUAGE FRIEND
+                </div>
+
+                <h1>
+                    Let's <span class="headline-accent">talk!</span>
+                </h1>
+
+                <p>
+                    Choose your language and start speaking.
+                    Relax, be yourself and enjoy the conversation.
+                </p>
+
+            </div>
+
+
+            <div class="language-selector">
+
+                <label for="language">Choose your practice language</label>
+
+                <select id="language" name="language">
+                    <option value="English">English</option>
+                    <option value="Swedish">Swedish</option>
+                    <option value="Ukrainian">Ukrainian</option>
+                    <option value="German">German</option>
+                    <option value="French">French</option>
+                    <option value="Spanish">Spanish</option>
+                </select>
+
+            </div>
+
+
+            <section class="voice-interaction">
+
+                <div class="voice-visual" aria-hidden="true">
+
+                    <div class="voice-wave voice-wave-left">
+                        <svg viewBox="0 0 220 100" preserveAspectRatio="none">
+                            <path d="M2 50 C45 50, 55 12, 105 50 S165 88, 218 50" />
+                            <path d="M2 50 C48 50, 65 28, 110 50 S170 72, 218 50" />
+                        </svg>
+                    </div>
+
+                    <div class="voice-microphone">
+
+                        <div class="voice-microphone-inner">
+                            <svg class="voice-microphone-icon"
+                                 viewBox="0 0 48 48"
+                                 fill="none"
+                                 xmlns="http://www.w3.org/2000/svg">
+
+                                <rect x="18" y="5" width="12" height="25"
+                                      rx="6" stroke="currentColor"
+                                      stroke-width="2.2"/>
+
+                                <path d="M12 22V24C12 30.6 17.4 36 24 36C30.6 36 36 30.6 36 24V22"
+                                      stroke="currentColor"
+                                      stroke-width="2.2"
+                                      stroke-linecap="round"/>
+
+                                <path d="M24 36V43M18 43H30"
+                                      stroke="currentColor"
+                                      stroke-width="2.2"
+                                      stroke-linecap="round"/>
+
+                            </svg>
+                        </div>
+
+                    </div>
+
+                    <div class="voice-wave voice-wave-right">
+                        <svg viewBox="0 0 220 100" preserveAspectRatio="none">
+                            <path d="M2 50 C55 50, 65 12, 115 50 S175 88, 218 50" />
+                            <path d="M2 50 C48 50, 70 28, 110 50 S170 72, 218 50" />
+                        </svg>
+                    </div>
+
+                </div>
+
+
+                <div class="voice-status">
+                    Ready when you are
+                </div>
+
+                <p class="voice-instruction">
+                    Press the microphone button to begin your conversation.
+                </p>
+
+            </section>
+
+
+            <div class="voice-controls">
+
+                <button type="button"
+                        class="action-button primary-button voice-start-button">
+                    Start conversation
+                </button>
+
+                <button type="button"
+                        class="action-button voice-end-button"
+                        disabled>
+                    End conversation
+                </button>
+
+            </div>
+
+
+            <p class="voice-reassurance">
+                No pressure. No judgement. Just talk!
+            </p>
+
+        </main>
+
+
+        <footer class="footer">
+
+            <span class="footer-brand">
+                Just talk!
+                <span class="footer-dot">·</span>
+                Your Language Friend
+            </span>
+
+            <span class="footer-copyright">
+                © 2026 Just talk! All rights reserved.
+            </span>
+
+            <span class="footer-tagline">
+                Your space to speak freely.
+            </span>
+
+        </footer>
+
+    </div>
+
+</body>
+</html>

@@ -5,6 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="theme-color" content="#080d24">
+    <meta name="description"
+          content="Just talk! Your friendly AI speaking partner. Practise languages through natural voice conversations.">
+
     <title>Just talk! — Your Language Friend</title>
 
     <link rel="stylesheet"
@@ -13,149 +17,288 @@
 
 <body>
 
-    <header class="header">
-        <a href="/" class="brand">
-            <span class="brand-name">Just talk!</span>
-            <span class="tagline">Feel free</span>
-        </a>
+    <div class="app-shell">
 
-        <nav class="navigation">
-            <a href="/">Home</a>
-            <a href="#about">About</a>
-            <a href="#how-it-works">How it works</a>
-            <a href="/login">Log in</a>
-        </nav>
+        <!-- HEADER -->
 
-        <a href="#start" class="header-button">Start talking</a>
-    </header>
+        <header class="header">
 
-    <main>
-
-        <!-- HERO SECTION -->
-
-        <section class="hero">
-
-            <div class="hero-content">
-                <p class="welcome-text">YOUR LANGUAGE FRIEND</p>
-
-                <h1>
-                    <span class="headline-line">Don't be perfect.</span>
-                    <span class="headline-accent">Just talk!</span>
-                </h1>
-
-                <p class="hero-description">
-                    A friendly place to speak, share ideas
-                    and feel comfortable being yourself.
-                </p>
-
-                <a href="#start" class="start-button">
-                    Start a conversation
-                    <span aria-hidden="true">→</span>
-                </a>
-
-                <p class="hero-note">
-                    No pressure. No judgement. Just conversation.
-                </p>
-            </div>
-
-            <div class="hero-image">
-                <div class="image-placeholder">
-                    <span>Our photo will be here</span>
-                </div>
-            </div>
-
-        </section>
-
-
-        <!-- ABOUT SECTION -->
-
-        <section class="values" id="about">
-
-            <h2>Here, you can just be yourself.</h2>
-
-            <div class="values-grid">
-
-                <p>You can speak without being judged.</p>
-
-                <p>You don't need to know everything.</p>
-
-                <p>You can make mistakes.</p>
-
-                <p>You can talk about things that matter to you.</p>
-
-            </div>
-
-        </section>
-
-
-        <!-- HOW IT WORKS SECTION -->
-
-        <section class="learning-section" id="how-it-works">
-
-            <h2>How it works</h2>
-
-            <p class="learning-intro">
-                Talk naturally. Learn along the way.
-            </p>
-
-            <p class="learning-description">
-                Your Language Friend helps you practise your language
-                through real conversations. Discover new words,
-                express your thoughts and improve your skills
-                at your own pace.
-            </p>
-
-            <div class="learning-grid">
-
-                <div class="learning-card">
-                    <h3>Speak freely</h3>
-                    <p>
-                        Build confidence through everyday conversations.
-                    </p>
-                </div>
-
-                <div class="learning-card">
-                    <h3>Learn new words</h3>
-                    <p>
-                        Discover useful expressions in context.
-                    </p>
-                </div>
-
-                <div class="learning-card">
-                    <h3>Improve naturally</h3>
-                    <p>
-                        Develop your skills one conversation at a time.
-                    </p>
-                </div>
-
-                <div class="learning-card">
-                    <h3>Get help when you need it</h3>
-                    <p>
-                        Ask questions and receive gentle explanations.
-                    </p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- START SECTION -->
-
-        <section class="start-section" id="start">
-
-            <h2>Ready to talk?</h2>
-
-            <p>Your language journey starts with a conversation.</p>
-
-            <a href="/chat" class="start-button">
-                Let's talk
-                <span aria-hidden="true">→</span>
+            <a href="/" class="brand" aria-label="Just talk home">
+                <span class="brand-name">
+                    Just <span>talk!</span>
+                </span>
+                <span class="tagline">YOUR LANGUAGE FRIEND</span>
             </a>
 
-        </section>
+            <nav class="navigation" aria-label="Main navigation">
 
-    </main>
+                <a href="/" class="nav-link active">
+                    Home
+                </a>
+
+                <a href="/how-it-works" class="nav-link">
+                    How it works
+                </a>
+
+                <a href="/voice" class="nav-link">
+                    Start Conversation
+                </a>
+
+            </nav>
+
+        </header>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="home-page">
+
+            <section class="hero" id="home">
+
+                <div class="hero-content">
+
+                    <div class="welcome-label">
+                        <span class="status-dot"></span>
+                        YOUR SPACE TO SPEAK FREELY
+                    </div>
+
+                    <h1>
+                        Speak a new language
+                        <span class="headline-accent">
+                            with confidence.
+                        </span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Your friendly AI speaking partner.
+                        Practise through natural voice conversations,
+                        make mistakes without fear and build confidence
+                        at your own pace.
+                    </p>
+
+
+                    <!-- BENEFITS -->
+
+                    <div class="benefits">
+
+                        <div class="benefit">
+                            <span class="benefit-icon">✦</span>
+                            <span>Real conversations</span>
+                        </div>
+
+                        <div class="benefit">
+                            <span class="benefit-icon">✧</span>
+                            <span>Build confidence</span>
+                        </div>
+
+                        <div class="benefit">
+                            <span class="benefit-icon">◈</span>
+                            <span>Learn at your own pace</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- MAIN ACTIONS -->
+
+                    <div class="hero-actions">
+
+                        <a href="/how-it-works"
+                           class="action-button secondary-button">
+                            <span>How it works</span>
+                            <span class="button-arrow"
+                                  aria-hidden="true">↗</span>
+                        </a>
+
+                        <a href="/voice"
+                           class="action-button primary-button">
+                            <span>Start conversation</span>
+                            <span class="button-arrow"
+                                  aria-hidden="true">↗</span>
+                        </a>
+
+                    </div>
+
+
+                    <p class="hero-note">
+                        No pressure. No judgement. Just conversation.
+                    </p>
+
+                </div>
+
+
+                <!-- ABSTRACT VOICE VISUAL -->
+
+                <div class="hero-visual"
+                     role="img"
+                     aria-label="Abstract glowing sound waves surrounding a microphone">
+
+                    <div class="visual-glow"></div>
+
+                    <div class="orbital orbital-one"></div>
+                    <div class="orbital orbital-two"></div>
+                    <div class="orbital orbital-three"></div>
+
+                    <svg class="sound-wave"
+                         viewBox="0 0 600 360"
+                         xmlns="http://www.w3.org/2000/svg"
+                         aria-hidden="true">
+
+                        <defs>
+                            <linearGradient id="waveGradient"
+                                            x1="0%" y1="0%"
+                                            x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#21e6e9"/>
+                                <stop offset="50%" stop-color="#438dff"/>
+                                <stop offset="100%" stop-color="#a36aff"/>
+                            </linearGradient>
+
+                            <filter id="waveGlow"
+                                    x="-50%" y="-50%"
+                                    width="200%" height="200%">
+                                <feGaussianBlur stdDeviation="5"
+                                                result="blur"/>
+                                <feMerge>
+                                    <feMergeNode in="blur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+
+                        <g fill="none"
+                           stroke="url(#waveGradient)"
+                           stroke-linecap="round"
+                           filter="url(#waveGlow)">
+
+                            <path d="M25 180
+                                     C100 180 100 70 180 70
+                                     S260 290 330 290
+                                     S430 85 575 180"
+                                  stroke-width="2.5"
+                                  opacity=".65"/>
+
+                            <path d="M25 180
+                                     C105 180 125 105 190 105
+                                     S260 255 330 255
+                                     S435 115 575 180"
+                                  stroke-width="2"
+                                  opacity=".8"/>
+
+                            <path d="M25 180
+                                     C115 180 135 130 200 130
+                                     S265 230 330 230
+                                     S445 135 575 180"
+                                  stroke-width="1.5"
+                                  opacity=".9"/>
+
+                            <path d="M25 180
+                                     C110 180 150 155 210 155
+                                     S270 205 330 205
+                                     S450 155 575 180"
+                                  stroke-width="1.5"
+                                  opacity=".6"/>
+
+                            <path d="M25 180
+                                     C120 180 155 45 220 45
+                                     S275 315 340 315
+                                     S455 65 575 180"
+                                  stroke-width="1"
+                                  opacity=".35"/>
+
+                        </g>
+
+                        <g fill="#4be7f1">
+                            <circle cx="25" cy="180" r="3"/>
+                            <circle cx="575" cy="180" r="3"/>
+                            <circle cx="180" cy="70" r="3"/>
+                            <circle cx="330" cy="290" r="3"/>
+                        </g>
+
+                    </svg>
+
+
+                    <!-- MICROPHONE -->
+
+                    <div class="microphone-orb">
+
+                        <div class="microphone-ring">
+                            <div class="microphone-inner">
+
+                                <svg class="microphone-icon"
+                                     viewBox="0 0 64 64"
+                                     xmlns="http://www.w3.org/2000/svg"
+                                     aria-hidden="true">
+
+                                    <rect x="24"
+                                          y="9"
+                                          width="16"
+                                          height="30"
+                                          rx="8"
+                                          fill="none"
+                                          stroke="currentColor"
+                                          stroke-width="2.5"/>
+
+                                    <path d="M16 30
+                                             V32
+                                             C16 41 23 48 32 48
+                                             C41 48 48 41 48 32
+                                             V30"
+                                          fill="none"
+                                          stroke="currentColor"
+                                          stroke-width="2.5"
+                                          stroke-linecap="round"/>
+
+                                    <path d="M32 48 V56
+                                             M24 56 H40"
+                                          fill="none"
+                                          stroke="currentColor"
+                                          stroke-width="2.5"
+                                          stroke-linecap="round"/>
+
+                                </svg>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- VISUAL CAPTION -->
+
+                    <div class="visual-caption">
+                        <span class="caption-line"></span>
+                        <span>LET YOUR VOICE BE HEARD</span>
+                        <span class="caption-line"></span>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- FOOTER -->
+
+        <footer class="footer">
+
+            <span class="footer-brand">
+                Just talk!
+                <span class="footer-dot">·</span>
+                Your Language Friend
+            </span>
+
+            <span class="footer-copyright">
+                © 2026 Just talk! All rights reserved.
+            </span>
+
+            <span class="footer-tagline">
+                Your space to speak freely.
+            </span>
+
+        </footer>
+
+    </div>
 
 </body>
 </html>
